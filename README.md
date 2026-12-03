@@ -1,6 +1,6 @@
 # Structure-Aware Light Field Referring Image Segmentation via Epipolar Geometric Priors
 
-**by Qian Xu, [Qiong Wang](https://homepage.zjut.edu.cn/wq1/), Tiantian Zeng, [Ting Su](https://www.smbu.edu.cn/info/5731/108711.htm), [Yan Li](https://homepage.zjut.edu.cn/yanl/), Huiyu Duan, [Shishun Tian](https://shishuntian.github.io/)** and Guangtao Zhai
+**by Qian Xu, [Qiong Wang](https://homepage.zjut.edu.cn/wq1/), Tiantian Zeng, [Ting Su](https://www.smbu.edu.cn/info/5731/108711.htm), [Yan Li](https://homepage.zjut.edu.cn/yanl/), Huiyu Duan, [Shishun Tian**](https://shishuntian.github.io/) and Guangtao Zhai
 
 **[[ICIG2026 Paper]](https://link.springer.com/chapter/10.1007/978-981-92-7198-6_50)**
 
